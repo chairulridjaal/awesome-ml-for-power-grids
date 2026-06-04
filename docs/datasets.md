@@ -43,11 +43,12 @@ Geography guide: global, US, EU, UK, ASEAN, Indonesia, or country-specific.
 
 ## Solar, irradiance, and weather
 
-### [NSRDB](https://nsrdb.nrel.gov/)
+### NSRDB
 
 - **License/access:** account-gated/restricted
 - **Geography:** primarily US, with some international products
 - **Use for:** solar irradiance and PV forecasting.
+- **Search terms:** `NREL NSRDB`, `National Solar Radiation Database`.
 
 ### [ERA5](https://cds.climate.copernicus.eu/)
 
@@ -105,11 +106,12 @@ Geography guide: global, US, EU, UK, ASEAN, Indonesia, or country-specific.
 - **Geography:** UK
 - **Use for:** NILM and appliance disaggregation.
 
-### [REDD](http://redd.csail.mit.edu/)
+### REDD
 
 - **License/access:** research; upstream availability varies
 - **Geography:** US
 - **Use for:** older but common NILM benchmark.
+- **Notes:** upstream hosting has been unstable; verify current access through NILM dataset mirrors before using it in new work.
 
 ### [REFIT](https://pureportal.strath.ac.uk/en/datasets/refit-electrical-load-measurements-cleaned)
 
@@ -117,11 +119,12 @@ Geography guide: global, US, EU, UK, ASEAN, Indonesia, or country-specific.
 - **Geography:** UK
 - **Use for:** household load and appliance-level studies.
 
-### [EIA Open Data](https://www.eia.gov/opendata/)
+### EIA Open Data
 
 - **License/access:** open
 - **Geography:** US
 - **Use for:** balancing-authority load, generation, fuel, and market-adjacent data.
+- **Search terms:** `EIA Open Data API`, `EIA API v2 electricity`.
 
 ### ISO/RTO open data
 
@@ -130,17 +133,19 @@ Geography guide: global, US, EU, UK, ASEAN, Indonesia, or country-specific.
 - **Use for:** load, generation mix, LMPs, outages, reserves, congestion, and ancillary-service data.
 - **Start with:** PJM, CAISO, ERCOT, NYISO, MISO, ISO-NE, and SPP portals.
 
-### [NREL End-Use Load Profiles](https://www.nrel.gov/buildings/end-use-load-profiles.html)
+### NREL End-Use Load Profiles
 
 - **License/access:** open/research
 - **Geography:** US
 - **Use for:** building load profiles, ResStock/ComStock workflows, and demand flexibility.
+- **Search terms:** `NREL End-Use Load Profiles`, `ResStock ComStock load profiles`.
 
-### [Ausgrid Solar Home Electricity Data](https://www.ausgrid.com.au/Industry/Our-Research/Data-to-share/Solar-home-electricity-data)
+### Ausgrid Solar Home Electricity Data
 
 - **License/access:** open/research
 - **Geography:** Australia
 - **Use for:** residential rooftop PV and load forecasting.
+- **Notes:** public page URLs move; search the exact dataset name on Ausgrid's site.
 
 ## EV charging
 
@@ -150,11 +155,12 @@ Geography guide: global, US, EU, UK, ASEAN, Indonesia, or country-specific.
 - **Geography:** US
 - **Use for:** EV charging sessions, scheduling, and congestion studies.
 
-### [ElaadNL Open Data](https://platform.elaad.io/)
+### ElaadNL Open Data
 
 - **License/access:** open
 - **Geography:** Netherlands
 - **Use for:** EV charging transaction analysis.
+- **Search terms:** `ElaadNL Open Data`, `ElaadNL EV charging transactions`.
 
 ## Battery and storage
 
@@ -242,11 +248,12 @@ Geography guide: global, US, EU, UK, ASEAN, Indonesia, or country-specific.
 - **Geography:** global
 - **Use for:** long-horizon land-use and infrastructure-change studies.
 
-### [Global Renewables Watch](https://www.globalrenewableswatch.org/)
+### Global Renewables Watch
 
 - **License/access:** public viewer; data access varies
 - **Geography:** global
 - **Use for:** utility-scale solar and wind asset mapping.
+- **Search terms:** `Global Renewables Watch`.
 
 ## ASEAN / Indonesia-specific
 

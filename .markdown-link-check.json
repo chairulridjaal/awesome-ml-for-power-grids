@@ -15,14 +15,5 @@
   ],
   "retryOn429": true,
   "timeout": "20s",
-  "aliveStatusCodes": [
-    200,
-    206,
-    301,
-    302,
-    307,
-    308,
-    403,
-    429
-  ]
+  "aliveStatusCodes": [200, 206, 301, 302, 307, 308, 403, 429]
 }

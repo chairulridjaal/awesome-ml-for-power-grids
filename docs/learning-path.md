@@ -34,7 +34,7 @@ You can explain buses, generators, loads, P/Q injections, power flow, optimal po
 ### Tutorials
 
 - [pandapower getting started](https://www.pandapower.org/start/) (30 min): build a small network and run a power flow.
-- [PyPSA user guide](https://docs.pypsa.org/latest/user-guide/user-guide/) (45 min): learn the network and optimization model.
+- [PyPSA documentation](https://docs.pypsa.org/latest/) (45 min): learn the network and optimization model.
 - [Grid2Op documentation](https://grid2op.readthedocs.io/) (60 min): understand the RL environment abstraction.
 
 ### Milestone
