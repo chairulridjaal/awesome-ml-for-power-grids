@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: awesome-ml-for-power-grids
+message: "If this resource helps your work, cite the repository."
+type: dataset
+authors:
+  - family-names: Chairulridjal
+    given-names: Mochamad
+repository-code: "https://github.com/chairulridjaal/awesome-ml-for-power-grids"
+license: CC-BY-SA-4.0
+keywords:
+  - machine learning
+  - power systems
+  - power grids
+  - optimal power flow
+  - load forecasting
+  - renewable forecasting
+  - reinforcement learning
+  - ASEAN
+  - Indonesia
