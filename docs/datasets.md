@@ -106,12 +106,12 @@ Geography guide: global, US, EU, UK, ASEAN, Indonesia, or country-specific.
 - **Geography:** UK
 - **Use for:** NILM and appliance disaggregation.
 
-### REDD
+### [REDD](https://web.archive.org/web/20220812015008/http://redd.csail.mit.edu/)
 
-- **License/access:** research; upstream availability varies
+- **License/access:** research; original MIT host is archived
 - **Geography:** US
 - **Use for:** older but common NILM benchmark.
-- **Notes:** upstream hosting has been unstable; verify current access through NILM dataset mirrors before using it in new work.
+- **Notes:** prefer newer NILM datasets for fresh work; cite the archived source if you use REDD for comparability.
 
 ### [REFIT](https://pureportal.strath.ac.uk/en/datasets/refit-electrical-load-measurements-cleaned)
 
@@ -133,19 +133,19 @@ Geography guide: global, US, EU, UK, ASEAN, Indonesia, or country-specific.
 - **Use for:** load, generation mix, LMPs, outages, reserves, congestion, and ancillary-service data.
 - **Start with:** PJM, CAISO, ERCOT, NYISO, MISO, ISO-NE, and SPP portals.
 
-### NREL End-Use Load Profiles
+### [NREL End-Use Load Profiles](https://data.openei.org/submissions/4520)
 
 - **License/access:** open/research
 - **Geography:** US
 - **Use for:** building load profiles, ResStock/ComStock workflows, and demand flexibility.
 - **Search terms:** `NREL End-Use Load Profiles`, `ResStock ComStock load profiles`.
 
-### Ausgrid Solar Home Electricity Data
+### [Ausgrid Solar Home Electricity Data](https://web.archive.org/web/20240416141136/https://www.ausgrid.com.au/Industry/Our-Research/Data-to-share/Solar-home-electricity-data)
 
 - **License/access:** open/research
 - **Geography:** Australia
 - **Use for:** residential rooftop PV and load forecasting.
-- **Notes:** public page URLs move; search the exact dataset name on Ausgrid's site.
+- **Notes:** the original Ausgrid page has moved or disappeared; the archived page preserves the dataset context.
 
 ## EV charging
 
