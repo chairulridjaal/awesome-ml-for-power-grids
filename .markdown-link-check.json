@@ -5,6 +5,12 @@
     },
     {
       "pattern": "^https://www\\.eia\\.gov/"
+    },
+    {
+      "pattern": "^https://www\\.tensorflow\\.org/lite/microcontrollers$"
+    },
+    {
+      "pattern": "^https://otexts\\.com/fpp3/$"
     }
   ],
   "replacementPatterns": [
